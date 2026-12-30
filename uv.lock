@@ -6,9 +6,6 @@ resolution-markers = [
     "python_full_version < '3.15'",
 ]
 
-[manifest]
-overrides = [{ name = "trans", directory = "vendor/trans" }]
-
 [[package]]
 name = "annotated-types"
 version = "0.7.0"
@@ -340,12 +337,12 @@ wheels = [
 ]
 
 [[package]]
-name = "diskcache"
-version = "5.6.3"
+name = "diskcache-community"
+version = "5.8.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/3f/21/1c1ffc1a039ddcc459db43cc108658f32c57d271d7289a2794e401d0fdb6/diskcache-5.6.3.tar.gz", hash = "sha256:2c3a3fa2743d8535d832ec61c2054a1641f41775aa7c556758a109941e33e4fc", size = 67916, upload-time = "2023-08-31T06:12:00.316Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/37/be/7d958592a9b2867896a464e5d9cfe7110b7f53ffa4bcfba330364fbbda06/diskcache_community-5.8.5.tar.gz", hash = "sha256:f9d771b4ab53606cd9a4111d6dd065370e6a42eb2a6c22ea22d6558b85e62f12", size = 141485, upload-time = "2026-11-11T09:12:23.402Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/27/4570e78fc0bf5ea0ca45eb1de3818a23787af9b390c0b0a0033a1b8236f9/diskcache-5.6.3-py3-none-any.whl", hash = "sha256:5e31b2d5fbad117cc363ebaf6b689474db18a1f6438bc82358b024abd4c2ca19", size = 45550, upload-time = "2023-08-31T06:11:58.822Z" },
+    { url = "https://files.pythonhosted.org/packages/72/3f/c585913b31d53560a521f792af2baec9f187e8bd624b36f0a980b45ba0c9/diskcache_community-5.8.5-py3-none-any.whl", hash = "sha256:a4f603839e2f802fb49a29f7239206017b12e001eb1e26a696af4fa0290cd7df", size = 83349, upload-time = "2026-11-11T09:12:22.088Z" },
 ]
 
 [[package]]
@@ -425,22 +422,21 @@ wheels = [
 
 [[package]]
 name = "imdbpie"
-version = "5.7.0"
+version = "5.8.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "boto" },
     { name = "botocore" },
-    { name = "diskcache" },
+    { name = "diskcache-community" },
     { name = "python-dateutil" },
     { name = "requests" },
     { name = "setuptools" },
-    { name = "trans" },
     { name = "wheel" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/eb/b8/692c01b22134afc06fd5ab38b6a347c3cdac787f07432088391c82bd8b07/imdbpie-5.7.0.tar.gz", hash = "sha256:b10796ab506e7ae3d01fb25be432aa34b208728cf59985ba24be764e12f6adf7", size = 14829, upload-time = "2026-04-05T20:09:09.849Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/67/6f/ccc231b83bf90aa748aacc100f67ba19213a1ef350c09c69e174da01934e/imdbpie-5.8.4.tar.gz", hash = "sha256:f4dc50d31bb1875700328f21798fd9e22a33f8a7b65058f0b4c900eb2f74be12", size = 31792, upload-time = "2026-12-18T23:12:41.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f1/5c/604e3c33e392c8b01bed5e4c0df58df5c5f07e6bd6373257cede4a17abfa/imdbpie-5.7.0-py2.py3-none-any.whl", hash = "sha256:fe68270c0aafaef2ca8a5e928b3156ebac1e87632f5e09957f062420e3ad8878", size = 12953, upload-time = "2026-04-05T20:09:08.019Z" },
+    { url = "https://files.pythonhosted.org/packages/82/25/019ca7bcf7db14ce607fa4ce95a033adb1e08ea1a11755820850ab906935/imdbpie-5.8.4-py3-none-any.whl", hash = "sha256:e9f87890bf325739993da7b4c2897819f8a4e065dc986b5728abedb652610e2a", size = 28420, upload-time = "2026-12-18T23:12:40.113Z" },
 ]
 
 [[package]]
@@ -1222,11 +1218,11 @@ wheels = [
 
 [[package]]
 name = "setuptools"
-version = "82.0.1"
+version = "84.2.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4f/db/cfac1baf10650ab4d1c111714410d2fbb77ac5a616db26775db562c8fab2/setuptools-82.0.1.tar.gz", hash = "sha256:7d872682c5d01cfde07da7bccc7b65469d3dca203318515ada1de5eda35efbf9", size = 1152316, upload-time = "2026-03-09T12:47:17.221Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz", hash = "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc", size = 1230289, upload-time = "2026-10-20T19:01:37.742Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/76/f789f7a86709c6b087c5a2f52f911838cad707cc613162401badc665acfe/setuptools-82.0.1-py3-none-any.whl", hash = "sha256:a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb", size = 1006223, upload-time = "2026-03-09T12:47:15.026Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl", hash = "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2", size = 876263, upload-time = "2026-10-20T19:01:35.678Z" },
 ]
 
 [[package]]
@@ -1283,11 +1279,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/05/52/9f1a62feab6ed368aff068524ff414f26a6daebc7361861035ae00b05530/sqlalchemy-2.0.49-cp314-cp314t-win_amd64.whl", hash = "sha256:275424295f4256fd301744b8f335cff367825d270f155d522b30c7bf49903ee7", size = 2184178, upload-time = "2026-04-03T17:02:08.623Z" },
     { url = "https://files.pythonhosted.org/packages/e5/30/8519fdde58a7bdf155b714359791ad1dc018b47d60269d5d160d311fdc36/sqlalchemy-2.0.49-py3-none-any.whl", hash = "sha256:ec44cfa7ef1a728e88ad41674de50f6db8cfdb3e2af84af86e0041aaf02d43d0", size = 1942158, upload-time = "2026-04-03T16:53:44.135Z" },
 ]
-
-[[package]]
-name = "trans"
-version = "2.1.0"
-source = { directory = "vendor/trans" }
 
 [[package]]
 name = "types-pyyaml"

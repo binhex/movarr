@@ -47,19 +47,12 @@ where = ["src"]
 [tool.setuptools.package-data]
 "*" = ["py.typed"]
 
-# `trans` 2.1.0 is only published as a bzip2 sdist, which uv >= 0.12 refuses to
-# extract. Resolve it from the vendored copy instead (see vendor/trans/README.md).
-[tool.uv]
-override-dependencies = ["trans>=2.1.0"]
-
 [tool.uv.sources]
-trans = { path = "vendor/trans" }
 pytest-crap = { git = "https://github.com/binhex/pytest-crap.git", rev = "v0.3.1" }
 
 [tool.ruff]
 line-length = 120
 target-version = "py312"
-extend-exclude = ["vendor"]
 
 [tool.ruff.lint]
 select = [
